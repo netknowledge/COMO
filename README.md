@@ -68,7 +68,8 @@ torchrun --nproc_per_node=4 scripts/train/train_joint_mle_mrt.py \
     --visual_reward_encoder data/mol_discriminator/20260321_final.pth
 ```
 
-All recipes, data licenses, and the exact hyperparameters of the released checkpoints: the [training guide](doc/training.md). Training data: [Keylab/COMO `training_data/`](https://huggingface.co/Keylab/COMO/tree/main/training_data).
+All recipes, data licenses, and the exact hyperparameters of the released checkpoints: the [training guide](doc/training.md).  
+Training data: Hugging Face (**[Keylab/COMO](https://huggingface.co/Keylab/COMO/tree/main/training_data)**).
 
 ## Documentation
 
